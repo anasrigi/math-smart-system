@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>سامانه هوشمند آموزش ریاضی</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- فرمول های شناور -->
+<div class="floating-math">
+<span>x²+y²=z²</span>
+<span>π</span>
+<span>√25</span>
+<span>a+b</span>
+<span>3x+2</span>
+<span>∑</span>
+<span>∞</span>
+<span>Δ</span>
+</div>
+
+<!-- صفحه آغازین -->
+
+<section id="welcomePage" class="page active">
+
+<div class="hero">
+
+<h1>سامانه هوشمند آموزش ریاضی</h1>
+
+<h3>
+طراحی و گردآوری
+<br>
+انس ریگی
+</h3>
+
+<button onclick="openGrades()">
+ورود به سامانه
+</button>
+
+</div>
+
+</section>
+
+<!-- انتخاب پایه -->
+
+<section id="gradePage" class="page">
+
+<div class="glass-box">
+
+<h2>انتخاب پایه تحصیلی</h2>
+
+<div class="grade-grid">
+
+<div class="grade-card active-grade"
+onclick="openLogin()">
+
+<i class="fa-solid fa-lock-open"></i>
+
+<h3>پایه هفتم</h3>
+
+<p>فعال</p>
+
+</div>
+
+<div class="grade-card locked">
+<i class="fa-solid fa-lock"></i>
+<h3>پایه هشتم</h3>
+<p>به زودی</p>
+</div>
+
+<div class="grade-card locked">
+<i class="fa-solid fa-lock"></i>
+<h3>پایه نهم</h3>
+<p>به زودی</p>
+</div>
+
+<div class="grade-card locked">
+<i class="fa-solid fa-lock"></i>
+<h3>پایه دهم</h3>
+<p>به زودی</p>
+</div>
+
+<div class="grade-card locked">
+<i class="fa-solid fa-lock"></i>
+<h3>پایه یازدهم</h3>
+<p>به زودی</p>
+</div>
+
+<div class="grade-card locked">
+<i class="fa-solid fa-lock"></i>
+<h3>پایه دوازدهم</h3>
+<p>به زودی</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ورود -->
+
+<section id="loginPage" class="page">
+
+<div class="glass-box login-box">
+
+<h2>ورود دانش آموز</h2>
+
+<input type="text" placeholder="نام کاربری">
+
+<input type="password" placeholder="رمز عبور">
+
+<button onclick="openDashboard()">
+ورود
+</button>
+
+</div>
+
+</section>
+
+<!-- داشبورد -->
+
+<section id="dashboardPage" class="page">
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<h2>ریاضی</h2>
+
+<ul>
+
+<li onclick="showHome()">
+<i class="fa-solid fa-house"></i>
+خانه
+</li>
+
+<li onclick="showEducation()">
+<i class="fa-solid fa-book"></i>
+آموزش
+</li>
+
+<li onclick="showDescriptive()">
+<i class="fa-solid fa-pen"></i>
+ارزشیابی تشریحی
+</li>
+
+<li onclick="showTest()">
+<i class="fa-solid fa-list-check"></i>
+ارزشیابی تستی
+</li>
+
+<li onclick="showAbout()">
+<i class="fa-solid fa-user"></i>
+درباره طراح
+</li>
+
+</ul>
+
+</aside>
+
+<main id="contentArea">
+
+<div class="welcome-dashboard">
+
+<h1>به سامانه هوشمند آموزش ریاضی خوش آمدید</h1>
+
+<p>
+پایه هفتم فعال است.
+<br>
+پایه های هشتم تا دوازدهم در نسخه های بعدی فعال خواهند شد.
+</p>
+
+</div>
+
+</main>
+
+</div>
+
+</section>
+
+<script src="lessons.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
